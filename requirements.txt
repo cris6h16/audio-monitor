@@ -1,0 +1,4 @@
+pycaw
+numpy
+requests
+comtypes
